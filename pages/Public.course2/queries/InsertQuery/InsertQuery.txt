@@ -1,0 +1,28 @@
+INSERT INTO public."course" (
+	"course_id",
+	"course_name",
+	"course_department",
+	"prof_id",
+	"semester",
+	"year",
+	"section_id",
+	"meeting_day",
+	"start_time",
+	"end_time",
+	"location",
+	"course_num"
+)
+VALUES (
+	'{{insert_form.formData.course_id}}',
+	'{{insert_form.formData.course_name}}',
+	'{{insert_form.formData.course_department}}',
+	'{{insert_form.formData.prof_id}}',
+	'{{insert_form.formData.semester}}',
+	'{{insert_form.formData.year}}',
+	'{{insert_form.formData.section_id}}',
+	'{{insert_form.formData.meeting_day}}',
+	'{{insert_form.formData.start_time}}',
+	'{{insert_form.formData.end_time}}',
+	'{{insert_form.formData.location}}',
+	'{{insert_form.formData.course_num}}'
+);

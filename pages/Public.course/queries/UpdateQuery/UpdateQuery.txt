@@ -1,0 +1,13 @@
+UPDATE public."course" SET
+		"course_name" = '{{update_form.fieldState.course_name.isVisible ? update_form.formData.course_name : update_form.sourceData.course_name}}',
+		"course_department" = '{{update_form.fieldState.course_department.isVisible ? update_form.formData.course_department : update_form.sourceData.course_department}}',
+    "prof_id" = '{{update_form.fieldState.prof_id.isVisible ? update_form.formData.prof_id : update_form.sourceData.prof_id}}',
+		"semester" = '{{update_form.fieldState.semester.isVisible ? update_form.formData.semester : update_form.sourceData.semester}}',
+		"year" = '{{update_form.fieldState.year.isVisible ? update_form.formData.year : update_form.sourceData.year}}',
+		"section_id" = '{{update_form.fieldState.section_id.isVisible ? update_form.formData.section_id : update_form.sourceData.section_id}}',
+		"meeting_day" = '{{update_form.fieldState.meeting_day.isVisible ? update_form.formData.meeting_day : update_form.sourceData.meeting_day}}',
+		"start_time" = '{{update_form.fieldState.start_time.isVisible ? update_form.formData.start_time : update_form.sourceData.start_time}}',
+		"end_time" = '{{update_form.fieldState.end_time.isVisible ? update_form.formData.end_time : update_form.sourceData.end_time}}',
+		"location" = '{{update_form.fieldState.location.isVisible ? update_form.formData.location : update_form.sourceData.location}}',
+		"course_num" = '{{update_form.fieldState.course_num.isVisible ? update_form.formData.course_num : update_form.sourceData.course_num}}'
+	WHERE "course_id" = {{data_table.selectedRow.course_id}};

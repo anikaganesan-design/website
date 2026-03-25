@@ -1,0 +1,2 @@
+DELETE FROM public."course"
+  WHERE "course_id" = {{data_table.triggeredRow.course_id}};

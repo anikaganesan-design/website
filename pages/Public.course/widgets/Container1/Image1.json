@@ -1,0 +1,38 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 39,
+  "boxShadow": "none",
+  "defaultImage": "https://assets.appsmith.com/widgets/default.png",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "enableDownload": false,
+  "enableRotation": false,
+  "flexVerticalAlignment": "start",
+  "image": "",
+  "imageShape": "RECTANGLE",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "4pnwt4gj1w",
+  "leftColumn": 19,
+  "maxZoomLevel": 1,
+  "mobileBottomRow": 39,
+  "mobileLeftColumn": 19,
+  "mobileRightColumn": 31,
+  "mobileTopRow": 27,
+  "needsErrorInfo": false,
+  "objectFit": "cover",
+  "parentColumnSpace": 6.628662109375,
+  "parentId": "59rw5mx0bq",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 31,
+  "topRow": 27,
+  "type": "IMAGE_WIDGET",
+  "version": 1,
+  "widgetId": "tnsaxrln3l",
+  "widgetName": "Image1"
+}

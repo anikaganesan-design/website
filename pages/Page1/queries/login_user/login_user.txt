@@ -1,0 +1,1 @@
+SELECT * FROM public.student WHERE student_username = '{{Input1.text}}' AND student_password = '{{Input2.text}}' LIMIT 1;
