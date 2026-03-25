@@ -1,0 +1,15 @@
+SELECT 
+    c.course_name,
+    c.course_num,
+    c.course_department,
+    c.semester,
+    c.year,
+    c.section_id,
+    c.meeting_day,
+    c.start_time,
+    c.end_time,
+    c.location
+FROM public.student s
+JOIN public.enrollment e ON s.student_id = e.student_id
+JOIN public.course c ON e.course_id = c.course_id
+WHERE s.student_username = '{{appsmith.store.username}}';
